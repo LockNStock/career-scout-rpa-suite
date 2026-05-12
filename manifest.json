@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "CareerScout Auto-Apply Extension",
+  "version": "1.0.0",
+  "description": "Chrome MV3 RPA Extension that bypasses React/Vue state bindings using DOM Prototype overrides for seamless ATS auto-filling.",
+  "permissions": [
+    "activeTab",
+    "storage"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://*.greenhouse.io/*", "https://*.lever.co/*", "https://*.workday.com/*"],
+      "js": ["content_script.js"]
+    }
+  ]
+}
